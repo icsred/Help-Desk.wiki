@@ -6,4 +6,3 @@
 * Uno
 * Dos
 * Tres
-# El mayor aprendizaje 🥰
